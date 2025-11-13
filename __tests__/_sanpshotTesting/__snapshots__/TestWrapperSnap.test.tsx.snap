@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextWrapper Snapshot Tests should match snapshot with custom style 1`] = `
+<Text
+  style={
+    {
+      "color": "red",
+      "fontSize": 20,
+    }
+  }
+>
+  Styled Text
+</Text>
+`;
+
+exports[`TextWrapper Snapshot Tests should match snapshot with default text 1`] = `
+<Text>
+  Sample Text
+</Text>
+`;
+
+exports[`TextWrapper Snapshot Tests should match snapshot with empty text 1`] = `<Text />`;
+
+exports[`TextWrapper Snapshot Tests should match snapshot with multiple props 1`] = `
+<Text
+  numberOfLines={2}
+  style={
+    {
+      "fontSize": 16,
+      "fontWeight": "bold",
+    }
+  }
+>
+  Multi Prop
+</Text>
+`;
+
+exports[`TextWrapper Snapshot Tests should match snapshot with testID 1`] = `
+<Text
+  testID="custom-text"
+>
+  Hello
+</Text>
+`;

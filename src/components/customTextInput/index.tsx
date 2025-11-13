@@ -1,10 +1,11 @@
 import { InputModeOptions, TextInput, View, ViewStyle } from "react-native";
 import React, { useState } from "react";
-import { PressableImage, TextWrapper } from "../";
 import { ValidationError } from "../../core/useForm";
 import { createTextInputStyle } from "./Style";
 import Glyphs from "../../assets/Glyphs";
-import { lightTheme } from "../../@theme/themes";
+import { useTheme } from "../../context/ThemeContext";
+import TextWrapper from "../textWrapper";
+import PressableImage from "../pressableImage";
 
 interface ICustomTextInputProps {
   onChangeText: (value: string) => void;
@@ -49,7 +50,7 @@ const CustomTextInput: React.FC<ICustomTextInputProps> = ({
     onChangeText("");
   };
   
-  const colors = lightTheme;
+  const { colors } = useTheme();
 
   const style = createTextInputStyle(colors, editable);
   return (
@@ -59,7 +60,7 @@ const CustomTextInput: React.FC<ICustomTextInputProps> = ({
           ref={inputRef}
           onChangeText={onTextChange}
           placeholder={placeholder}
-          placeholderTextColor={colors.primary}
+          placeholderTextColor={colors.textSecondary}
           style={style.textInputStyle}
           maxLength={maxLength}
           inputMode={inputMode}

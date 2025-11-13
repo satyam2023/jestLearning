@@ -1,16 +1,11 @@
 module.exports = {
   preset: 'react-native',
-  setupFilesAfterEnv: ['<rootDir>/__tests__/setup/mockAxios.ts'],
+  setupFilesAfterEnv: ['<rootDir>/__tests__/setup/mockAxios.ts',  '<rootDir>/__tests__/setup/setupTests.js'],
   testMatch: ['**/__tests__/**/*.(test|spec).(js|jsx|ts|tsx)'],
-
+  transformIgnorePatterns: [
+    'node_modules/(?!(@react-native|react-native|@react-navigation)/)',
+  ],
   collectCoverage: true,
-
-  // collectCoverageFrom: [
-  //   'src/**/*.{js,jsx,ts,tsx}', // all app code
-  //   '!src/**/*.d.ts',           // skip type files
-  //   '!src/**/index.{js,ts}',    // skip index files
-  // ],
-
   coverageDirectory: 'coverage',
 
   coverageReporters: ['text', 'lcov', 'json-summary'],

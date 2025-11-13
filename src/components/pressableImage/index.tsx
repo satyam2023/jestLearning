@@ -1,5 +1,11 @@
 import React from 'react';
-import { Image, ImageSourcePropType, ImageStyle, Pressable, ViewStyle } from 'react-native';
+import {
+  Image,
+  ImageSourcePropType,
+  ImageStyle,
+  Pressable,
+  ViewStyle,
+} from 'react-native';
 
 interface IPressableImageProps {
   src: ImageSourcePropType;
@@ -21,8 +27,12 @@ const PressableImage: React.FC<IPressableImageProps> = ({
   };
 
   return (
-    <Pressable style={containerStyle} onPress={onPress}>
-      <Image source={src} style={defaultImageStyle} />
+    <Pressable
+      style={containerStyle}
+      onPress={onPress}
+      testID="pressable-image"
+    >
+      <Image source={src} style={defaultImageStyle} testID='pressable-image-inner'/>
     </Pressable>
   );
 };

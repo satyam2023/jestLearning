@@ -21,10 +21,10 @@ export const createTextInputStyle = (colors: IColors, editable?: boolean) => {
       justifyContent: "space-between",
       flexDirection: "row",
       marginBottom: 16,
-      backgroundColor: editable ? colors.white : colors.disableButtonColor,
+      backgroundColor: editable ? colors.background : colors.disableButtonColor,
     },
     textInputStyle: {
-      color: colors.black,
+      color: colors.text,
       paddingVertical: 0,
       flexShrink: 1,
       flexGrow: 1,
@@ -34,7 +34,7 @@ export const createTextInputStyle = (colors: IColors, editable?: boolean) => {
     errorText: {
       marginTop: -12,
       marginBottom: 12,
-      color: colors.red,
+      color: colors.error,
       fontSize: 12,
     },
     crossIcon: {
